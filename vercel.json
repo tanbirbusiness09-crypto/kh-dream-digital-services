@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/assets/og-image.jpg",
+      "destination": "https://www.khdreamservices.com/hero-bg.png"
+    }
+  ]
+}
